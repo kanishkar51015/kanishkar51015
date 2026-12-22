@@ -1,30 +1,21 @@
-### :wave: Hi, I'm Kanishkar K
+### Hi, I'm Kanishkar 👋
 
-🌟 Enthusiastic Problem Solver on a Mission to Explore and Innovate for a Better Future 🌟
+**Software Engineer 2 @ Foundation AI** · Hyderabad, India  
+I build internal platforms, backend systems, and applied AI workflows that simplify complex operational processes.
 
-## Things I have done:
+#### What I Work On
+- Architecting reliable **multi-tenant onboarding & risk-processing systems** for document-heavy workflows
+- Designing **applied LLM pipelines** with structured validation, auditability, and deterministic outputs
+- Building **internal tooling & workflow automation** that eliminates manual operational bottlenecks
 
- - Poster Designing
- - Logo Designing
- - UI/UX
- - Web development
- - App development
- - Data Analytics
- - Machine Learning
- - Artificial Intelligence
- - Game Development
+#### Tech Stack
+- **Languages:** Python, TypeScript, JavaScript, SQL, C++
+- **Backend & AI:** FastAPI, Node.js, NestJS, Django, LangChain, REST & GraphQL APIs
+- **Frontend & Automation:** React, Next.js, Retool, n8n, Zapier, Google Apps Script
+- **Data & Infra:** PostgreSQL, MongoDB, AWS, Docker, Git
 
-<!--
-**kanishkar51015/kanishkar51015** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Previously
+- **Nova Benefits** — Built internal tools, automated messaging workflows, and data pipelines for payments and insurance operations.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect
+- LinkedIn: [linkedin.com/in/kkanishkar](http://linkedin.com/in/kkanishkar)
